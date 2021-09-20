@@ -15,7 +15,7 @@ The following is a living Unity documentation source for solutions to most commo
 01. Import your artwork assets
 02. Take a peek at how the assets are organized, or choose your own structure if you are comfortable with a different style
 
-# Level Design
+# Level Design (TODO: repurpose for RPG genre)
 **Tilemap**
 01. Create a new tile map: Hierarchy > Create > 2D Object > Tilemap
 02. Rename the tile map in the Inspector and note that the Tile Palette's Active Tilemap will update accordingly
